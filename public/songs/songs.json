@@ -18800,6 +18800,3068 @@
       ]
     }
   ]
+},
+{
+  "id": 1788683390489,
+  "title": "Hallelujah",
+  "artist": "Jeff Buckley",
+  "key": "3rd",
+  "sections": [
+    {
+      "title": "Verse 1",
+      "lines": [
+        {
+          "text": "I heard there was a secret chord",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 2
+            },
+            {
+              "chord": "Am",
+              "position": 20
+            }
+          ]
+        },
+        {
+          "text": "That David played and it pleased the Lord",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 5
+            },
+            {
+              "chord": "Am",
+              "position": 25
+            }
+          ]
+        },
+        {
+          "text": "But you don't really care for music, do you?",
+          "chords": [
+            {
+              "chord": "F",
+              "position": 4
+            },
+            {
+              "chord": "G",
+              "position": 30
+            },
+            {
+              "chord": "C",
+              "position": 37
+            },
+            {
+              "chord": "G",
+              "position": 46
+            }
+          ]
+        },
+        {
+          "text": "Well it goes like this the fourth, the fifth",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 8
+            },
+            {
+              "chord": "F",
+              "position": 27
+            },
+            {
+              "chord": "G",
+              "position": 39
+            }
+          ]
+        },
+        {
+          "text": "The minor fall and the major lift",
+          "chords": [
+            {
+              "chord": "Am",
+              "position": 4
+            },
+            {
+              "chord": "F",
+              "position": 23
+            }
+          ]
+        },
+        {
+          "text": "The baffled king composing hallelujah",
+          "chords": [
+            {
+              "chord": "G",
+              "position": 4
+            },
+            {
+              "chord": "E7",
+              "position": 20
+            },
+            {
+              "chord": "Am",
+              "position": 32
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chorus",
+      "lines": [
+        {
+          "text": "Hallelujah, hallelujah, hallelujah, hallelu-u-u-u-jah ....",
+          "chords": [
+            {
+              "chord": "F",
+              "position": 5
+            },
+            {
+              "chord": "Am",
+              "position": 17
+            },
+            {
+              "chord": "F",
+              "position": 29
+            },
+            {
+              "chord": "C",
+              "position": 41
+            },
+            {
+              "chord": "G",
+              "position": 46
+            },
+            {
+              "chord": "C",
+              "position": 50
+            },
+            {
+              "chord": "Am",
+              "position": 57
+            },
+            {
+              "chord": "C",
+              "position": 60
+            },
+            {
+              "chord": "Am",
+              "position": 62
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Verse 2",
+      "lines": [
+        {
+          "text": "Well, your faith was strong but you needed proof",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 11
+            },
+            {
+              "chord": "Am",
+              "position": 36
+            }
+          ]
+        },
+        {
+          "text": "You saw her bathing on the roof",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 4
+            },
+            {
+              "chord": "Am",
+              "position": 20
+            }
+          ]
+        },
+        {
+          "text": "Her beauty and the moonlight overthrew you",
+          "chords": [
+            {
+              "chord": "F",
+              "position": 4
+            },
+            {
+              "chord": "G",
+              "position": 29
+            },
+            {
+              "chord": "C",
+              "position": 33
+            },
+            {
+              "chord": "G",
+              "position": 46
+            }
+          ]
+        },
+        {
+          "text": "She tied you to her kitchen chair",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 4
+            },
+            {
+              "chord": "F",
+              "position": 20
+            },
+            {
+              "chord": "G",
+              "position": 28
+            }
+          ]
+        },
+        {
+          "text": "She broke your throne and she cut your hair",
+          "chords": [
+            {
+              "chord": "Am",
+              "position": 4
+            },
+            {
+              "chord": "F",
+              "position": 30
+            }
+          ]
+        },
+        {
+          "text": "And from your lips she drew the hallelujah",
+          "chords": [
+            {
+              "chord": "G",
+              "position": 4
+            },
+            {
+              "chord": "E7",
+              "position": 23
+            },
+            {
+              "chord": "Am",
+              "position": 37
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chorus",
+      "lines": [
+        {
+          "text": "Hallelujah, hallelujah, hallelujah, hallelu-u-u-u-jah ....",
+          "chords": [
+            {
+              "chord": "F",
+              "position": 5
+            },
+            {
+              "chord": "Am",
+              "position": 17
+            },
+            {
+              "chord": "F",
+              "position": 29
+            },
+            {
+              "chord": "C",
+              "position": 41
+            },
+            {
+              "chord": "G",
+              "position": 46
+            },
+            {
+              "chord": "C",
+              "position": 50
+            },
+            {
+              "chord": "Am",
+              "position": 57
+            },
+            {
+              "chord": "C",
+              "position": 60
+            },
+            {
+              "chord": "Am",
+              "position": 62
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Verse 3",
+      "lines": [
+        {
+          "text": "Baby, I've been here before",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 0
+            },
+            {
+              "chord": "Am",
+              "position": 16
+            }
+          ]
+        },
+        {
+          "text": "I've seen this room and I've walked this floor, you know",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 5
+            },
+            {
+              "chord": "Am",
+              "position": 29
+            }
+          ]
+        },
+        {
+          "text": "I used to live alone before I knew you",
+          "chords": [
+            {
+              "chord": "F",
+              "position": 2
+            },
+            {
+              "chord": "G",
+              "position": 23
+            },
+            {
+              "chord": "C",
+              "position": 30
+            },
+            {
+              "chord": "G",
+              "position": 41
+            }
+          ]
+        },
+        {
+          "text": "I've seen your flag on the marble arch",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 5
+            },
+            {
+              "chord": "F",
+              "position": 27
+            },
+            {
+              "chord": "G",
+              "position": 34
+            }
+          ]
+        },
+        {
+          "text": "And love is not a victory march",
+          "chords": [
+            {
+              "chord": "Am",
+              "position": 4
+            },
+            {
+              "chord": "F",
+              "position": 18
+            }
+          ]
+        },
+        {
+          "text": "It's a cold and it's a broken hallelujah",
+          "chords": [
+            {
+              "chord": "G",
+              "position": 7
+            },
+            {
+              "chord": "E7",
+              "position": 23
+            },
+            {
+              "chord": "Am",
+              "position": 35
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chorus",
+      "lines": [
+        {
+          "text": "Hallelujah, hallelujah, hallelujah, hallelu-u-u-u-jah ....",
+          "chords": [
+            {
+              "chord": "F",
+              "position": 5
+            },
+            {
+              "chord": "Am",
+              "position": 17
+            },
+            {
+              "chord": "F",
+              "position": 29
+            },
+            {
+              "chord": "C",
+              "position": 41
+            },
+            {
+              "chord": "G",
+              "position": 46
+            },
+            {
+              "chord": "C",
+              "position": 50
+            },
+            {
+              "chord": "Am",
+              "position": 57
+            },
+            {
+              "chord": "C",
+              "position": 60
+            },
+            {
+              "chord": "Am",
+              "position": 62
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Verse 4",
+      "lines": [
+        {
+          "text": "Well, there was a time when you let me know",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 12
+            },
+            {
+              "chord": "Am",
+              "position": 32
+            }
+          ]
+        },
+        {
+          "text": "What's really going on below",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 7
+            },
+            {
+              "chord": "Am",
+              "position": 20
+            }
+          ]
+        },
+        {
+          "text": "But now you never show that to me do you",
+          "chords": [
+            {
+              "chord": "F",
+              "position": 4
+            },
+            {
+              "chord": "G",
+              "position": 28
+            },
+            {
+              "chord": "C",
+              "position": 34
+            },
+            {
+              "chord": "G",
+              "position": 43
+            }
+          ]
+        },
+        {
+          "text": "But remember when I moved in you",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 6
+            },
+            {
+              "chord": "F",
+              "position": 20
+            },
+            {
+              "chord": "G",
+              "position": 29
+            }
+          ]
+        },
+        {
+          "text": "And the holy dove was moving too",
+          "chords": [
+            {
+              "chord": "Am",
+              "position": 8
+            },
+            {
+              "chord": "F",
+              "position": 22
+            }
+          ]
+        },
+        {
+          "text": "And every breath we drew was hallelujah",
+          "chords": [
+            {
+              "chord": "G",
+              "position": 4
+            },
+            {
+              "chord": "E7",
+              "position": 20
+            },
+            {
+              "chord": "Am",
+              "position": 34
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chorus",
+      "lines": [
+        {
+          "text": "Hallelujah, hallelujah, hallelujah, hallelu-u-u-u-jah ....",
+          "chords": [
+            {
+              "chord": "F",
+              "position": 5
+            },
+            {
+              "chord": "Am",
+              "position": 17
+            },
+            {
+              "chord": "F",
+              "position": 29
+            },
+            {
+              "chord": "C",
+              "position": 41
+            },
+            {
+              "chord": "G",
+              "position": 46
+            },
+            {
+              "chord": "C",
+              "position": 50
+            },
+            {
+              "chord": "Am",
+              "position": 57
+            },
+            {
+              "chord": "C",
+              "position": 60
+            },
+            {
+              "chord": "Am",
+              "position": 62
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Verse 5",
+      "lines": [
+        {
+          "text": "Well, maybe there's a God above",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 6
+            },
+            {
+              "chord": "Am",
+              "position": 22
+            }
+          ]
+        },
+        {
+          "text": "But all I've ever learned from love",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 4
+            },
+            {
+              "chord": "Am",
+              "position": 18
+            }
+          ]
+        },
+        {
+          "text": "Was how to shoot somebody who outdrew you",
+          "chords": [
+            {
+              "chord": "F",
+              "position": 4
+            },
+            {
+              "chord": "G",
+              "position": 26
+            },
+            {
+              "chord": "C",
+              "position": 33
+            },
+            {
+              "chord": "G",
+              "position": 42
+            }
+          ]
+        },
+        {
+          "text": "And it's not a cry that you hear at night",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 9
+            },
+            {
+              "chord": "F",
+              "position": 28
+            },
+            {
+              "chord": "G",
+              "position": 36
+            }
+          ]
+        },
+        {
+          "text": "It's not somebody who's seen the light",
+          "chords": [
+            {
+              "chord": "Am",
+              "position": 5
+            },
+            {
+              "chord": "F",
+              "position": 24
+            }
+          ]
+        },
+        {
+          "text": "It's a cold and it's a broken hallelujah",
+          "chords": [
+            {
+              "chord": "G",
+              "position": 7
+            },
+            {
+              "chord": "E7",
+              "position": 23
+            },
+            {
+              "chord": "Am",
+              "position": 35
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Outro",
+      "lines": [
+        {
+          "text": "Hallelujah, hallelujah, hallelujah, hallelu-u-u-u ....",
+          "chords": [
+            {
+              "chord": "F",
+              "position": 5
+            },
+            {
+              "chord": "Am",
+              "position": 17
+            },
+            {
+              "chord": "F",
+              "position": 29
+            },
+            {
+              "chord": "C",
+              "position": 41
+            },
+            {
+              "chord": "G",
+              "position": 46
+            }
+          ]
+        },
+        {
+          "text": "Hallelujah, hallelujah, hallelujah, hallelu-u-u-u ....",
+          "chords": [
+            {
+              "chord": "F",
+              "position": 5
+            },
+            {
+              "chord": "Am",
+              "position": 17
+            },
+            {
+              "chord": "F",
+              "position": 29
+            },
+            {
+              "chord": "C",
+              "position": 41
+            },
+            {
+              "chord": "G",
+              "position": 46
+            }
+          ]
+        },
+        {
+          "text": "Hallelujah, hallelujah, hallelujah, hallelu-u-u-u-u-u-u-u-u-u-u-u-u-u-u-u-ujah ....",
+          "chords": [
+            {
+              "chord": "F",
+              "position": 5
+            },
+            {
+              "chord": "Am",
+              "position": 17
+            },
+            {
+              "chord": "F",
+              "position": 29
+            },
+            {
+              "chord": "C",
+              "position": 45
+            },
+            {
+              "chord": "G",
+              "position": 51
+            },
+            {
+              "chord": "F",
+              "position": 56
+            },
+            {
+              "chord": "Am",
+              "position": 61
+            },
+            {
+              "chord": "F",
+              "position": 66
+            },
+            {
+              "chord": "Am",
+              "position": 70
+            }
+          ]
+        },
+        {
+          "text": "Halleluuuuuuujah",
+          "chords": [
+            {
+              "chord": "F",
+              "position": 5
+            },
+            {
+              "chord": "G",
+              "position": 9
+            },
+            {
+              "chord": "C",
+              "position": 15
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": 1788683956257,
+  "title": "Billie Jean",
+  "artist": "Michael Jackson",
+  "key": "2nd",
+  "sections": [
+    {
+  "title": "Riff #1",
+  "type": "tabs",
+    "tabs": [
+    "_______________________________________",
+    "Chord|Em                               |",
+    "    e|----------------|----------------|",
+    "    B|----------------|----------------|",
+    "    G|----------------|----------------|       X2",
+    "    D|2---0-2-0-------|2---0-2-0-------|",
+    "    A|--2-------2-0-2-|--2-------2-0-2-|",
+    "    E|----------------|----------------|",
+    "_______________________________________",
+    "Chord|                                 |",
+    "    e|0-x-----2-x-----|3-x-----2-x-----|",
+    "    B|0-x-----2-x-----|3-x-----2-x-----|",
+    "    G|0-x-----2-x-----|4-x-----2-x-----|       X2",
+    "    D|----------------|----------------|",
+    "    A|----------------|----------------|",
+    "    E|----------------|----------------|",
+    "_______________________________________"
+    ]
+    },
+    {
+      "title": "Verse 1",
+      "lines": [
+        {
+          "text": "She was more like a beauty queen from a movie scene",
+          "chords": [
+            {
+              "chord": "Em",
+              "position": 0
+            }
+          ]
+        },
+        {
+          "text": "I said don`t mind but what do you mean, I am the one",
+          "chords": [
+            {
+              "chord": "Am",
+              "position": 54
+            }
+          ]
+        },
+        {
+          "text": "Who will dance on the floor in the round",
+          "chords": [
+            {
+              "chord": "Em",
+              "position": 40
+            }
+          ]
+        },
+        {
+          "text": "She said I am the one",
+          "chords": [
+            {
+              "chord": "Am",
+              "position": 21
+            }
+          ]
+        },
+        {
+          "text": "Who will dance on the floor in the round?",
+          "chords": [
+            {
+              "chord": "Em",
+              "position": 42
+            }
+          ]
+        },
+        {
+          "text": "She told me her name was Billie Jean as she caused a scene.",
+          "chords": [
+            {
+              "chord": "Em",
+              "position": 13
+            }
+          ]
+        },
+        {
+          "text": "Then ev`ry head turned with eyes that dreamed",
+          "chords": [
+            {
+              "chord": "Em",
+              "position": 13
+            }
+          ]
+        },
+        {
+          "text": "Of being the one,",
+          "chords": [
+            {
+              "chord": "Am",
+              "position": 17
+            }
+          ]
+        },
+        {
+          "text": "Who will dance on the floor in the round",
+          "chords": [
+            {
+              "chord": "Em",
+              "position": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pre-Chorus",
+      "lines": [
+        {
+          "text": "People always told me, be careful what you do.",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 0
+            },
+            {
+              "chord": "Em",
+              "position": 26
+            }
+          ]
+        },
+        {
+          "text": "And don`t go around breaking young girls' hearts",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 10
+            },
+            {
+              "chord": "Em",
+              "position": 44
+            }
+          ]
+        },
+        {
+          "text": "And mother always told me, be careful who you love,",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 4
+            },
+            {
+              "chord": "Em",
+              "position": 30
+            }
+          ]
+        },
+        {
+          "text": "And be careful what you do, `cause the lie becomes the truth, hey",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 7
+            },
+            {
+              "chord": "B7",
+              "position": 39
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chorus",
+      "lines": [
+        {
+          "text": "Billie Jean is not my lover,",
+          "chords": [
+            {
+              "chord": "Em",
+              "position": 0
+            }
+          ]
+        },
+        {
+          "text": "She's just a girl who claims that I am the one",
+          "chords": [
+            {
+              "chord": "Am",
+              "position": 47
+            }
+          ]
+        },
+        {
+          "text": "But the kid is not my son",
+          "chords": [
+            {
+              "chord": "Em",
+              "position": 26
+            }
+          ]
+        },
+        {
+          "text": "She says I am the one,",
+          "chords": [
+            {
+              "chord": "Am",
+              "position": 22
+            }
+          ]
+        },
+        {
+          "text": "But the kid is not my son",
+          "chords": [
+            {
+              "chord": "Em",
+              "position": 25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Verse 2",
+      "lines": [
+        {
+          "text": "For forty days and forty nights, law was on her side",
+          "chords": [
+            {
+              "chord": "Em",
+              "position": 0
+            }
+          ]
+        },
+        {
+          "text": "But who can stand when she`s in demand, her schemes and plans",
+          "chords": [
+            {
+              "chord": "Am",
+              "position": 57
+            }
+          ]
+        },
+        {
+          "text": "`Cause we danced on the floor in the round.",
+          "chords": [
+            {
+              "chord": "Em",
+              "position": 40
+            }
+          ]
+        },
+        {
+          "text": "So take my strong advice: Just remember to always think twice",
+          "chords": [
+            {
+              "chord": "Am",
+              "position": 20
+            },
+            {
+              "chord": "Em",
+              "position": 57
+            }
+          ]
+        },
+        {
+          "text": "She told my baby we danced till three, and she looked at me,",
+          "chords": [
+            {
+              "chord": "Em",
+              "position": 6
+            }
+          ]
+        },
+        {
+          "text": "Then showed a photo. My baby cried.",
+          "chords": [
+            {
+              "chord": "Em",
+              "position": 6
+            }
+          ]
+        },
+        {
+          "text": "His eyes were like mine.",
+          "chords": [
+            {
+              "chord": "Am",
+              "position": 19
+            }
+          ]
+        },
+        {
+          "text": "Can we dance on the floor in the round?",
+          "chords": [
+            {
+              "chord": "Em",
+              "position": 35
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pre-Chorus",
+      "lines": [
+        {
+          "text": "People always told me, be careful what you do.",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 0
+            },
+            {
+              "chord": "Em",
+              "position": 26
+            }
+          ]
+        },
+        {
+          "text": "And don`t go around breaking young girls' hearts",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 10
+            },
+            {
+              "chord": "Em",
+              "position": 44
+            }
+          ]
+        },
+        {
+          "text": "But you came and stood right by me, just a smell of sweet perfume.",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 8
+            },
+            {
+              "chord": "Em",
+              "position": 43
+            }
+          ]
+        },
+        {
+          "text": "This happened much too soon. She called me to her room, hey",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 5
+            },
+            {
+              "chord": "B7",
+              "position": 33
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chorus",
+      "lines": [
+        {
+          "text": "Billie Jean is not my lover,",
+          "chords": [
+            {
+              "chord": "Em",
+              "position": 0
+            }
+          ]
+        },
+        {
+          "text": "She's just a girl who claims that I am the one",
+          "chords": [
+            {
+              "chord": "Am",
+              "position": 47
+            }
+          ]
+        },
+        {
+          "text": "But the kid is not my son",
+          "chords": [
+            {
+              "chord": "Em",
+              "position": 26
+            }
+          ]
+        },
+        {
+          "text": "Billie Jean is not my lover,",
+          "chords": [
+            {
+              "chord": "Em",
+              "position": 0
+            }
+          ]
+        },
+        {
+          "text": "She's just a girl who claims that I am the one",
+          "chords": [
+            {
+              "chord": "Am",
+              "position": 47
+            }
+          ]
+        },
+        {
+          "text": "But the kid is not my son",
+          "chords": [
+            {
+              "chord": "Em",
+              "position": 26
+            }
+          ]
+        },
+        {
+          "text": "She says I am the one,",
+          "chords": [
+            {
+              "chord": "Am",
+              "position": 22
+            }
+          ]
+        },
+        {
+          "text": "But the kid is not my son",
+          "chords": [
+            {
+              "chord": "Em",
+              "position": 25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chorus",
+      "lines": [
+        {
+          "text": "She says I am the one,",
+          "chords": [
+            {
+              "chord": "Am",
+              "position": 22
+            }
+          ]
+        },
+        {
+          "text": "But the kid is not my son",
+          "chords": [
+            {
+              "chord": "Em",
+              "position": 25
+            }
+          ]
+        },
+        {
+          "text": "Billie Jean is not my lover,",
+          "chords": [
+            {
+              "chord": "Em",
+              "position": 0
+            }
+          ]
+        },
+        {
+          "text": "She's just a girl who claims that I am the one",
+          "chords": [
+            {
+              "chord": "Am",
+              "position": 47
+            }
+          ]
+        },
+        {
+          "text": "But the kid is not my son",
+          "chords": [
+            {
+              "chord": "Em",
+              "position": 26
+            }
+          ]
+        },
+        {
+          "text": "She says I am the one,",
+          "chords": [
+            {
+              "chord": "Am",
+              "position": 22
+            }
+          ]
+        },
+        {
+          "text": "But the kid is not my son",
+          "chords": [
+            {
+              "chord": "Em",
+              "position": 25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Outro",
+      "lines": [
+        {
+          "text": "She says I am the one,",
+          "chords": [
+            {
+              "chord": "Em",
+              "position": 22
+            }
+          ]
+        },
+        {
+          "text": "She says he is my son",
+          "chords": [
+            {
+              "chord": "Em",
+              "position": 21
+            }
+          ]
+        },
+        {
+          "text": "She says I am the one,",
+          "chords": [
+            {
+              "chord": "Em",
+              "position": 22
+            }
+          ]
+        },
+        {
+          "text": "Billie Jean is not my lover....",
+          "chords": [
+            {
+              "chord": "Em",
+              "position": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": 1788685920590,
+  "title": "El Sitio De Mi Recreo",
+  "artist": "Antonio Vega",
+  "key": "3rd",
+  "sections": [
+    {
+      "title": "Finguerpicking",
+      "type": "tabs",
+      "tabs": [
+        "________________________________________",
+        "    e|----------------|----------------|",
+        "    B|--------3-------|------3---------|",
+        "    G|----0-------0---|----0-------0---|",
+        "    D|--4---4---4---4-|--4-------4---4-|",
+        "    A|----------------|----------------|",
+        "    E|3---------------|3---------------|",
+        "________________________________________",
+        "    e|----------------|----------------|",
+        "    B|--------3-------|------3---------|",
+        "    G|----0-------0---|----0-------0---|",
+        "    D|--4---4---4---4-|--4-------4---4-|",
+        "    A|----------------|----------------|",
+        "    E|0---------------|0---------------|",
+        "________________________________________",
+        "    e|----------------|----------------|",
+        "    B|--------1-------|------1---------|",
+        "    G|----2-------2---|----2-------2---|",
+        "    D|--2---2---2---2-|--2-------2---2-|",
+        "    A|0---------------|0---------------|",
+        "    E|----------------|----------------|",
+        "________________________________________",
+        "    e|----------------|----------------|",
+        "    B|--------0h1p0---|----------------|",
+        "    G|------2-------2-|-----2----------|",
+        "    D|----0-----------|-4/5---0--------|",
+        "    A|--0-------------|----------------|",
+        "    E|2---------------|----------------|",
+        "________________________________________"
+      ]
+    },
+    {
+      "title": "Verse",
+      "lines": [
+        {
+          "text": "Donde nos llevo la imaginación,",
+          "chords": [
+            {
+              "chord": "G",
+              "position": 0
+            }
+          ]
+        },
+        {
+          "text": "donde con los ojos cerrados,",
+          "chords": [
+            {
+              "chord": "Em",
+              "position": 0
+            }
+          ]
+        },
+        {
+          "text": "se divisan infinitos campos.",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 0
+            },
+            {
+              "chord": "Am",
+              "position": 14
+            },
+            {
+              "chord": "D",
+              "position": 26
+            }
+          ]
+        },
+        {
+          "text": "Donde se creo la primera luz,",
+          "chords": [
+            {
+              "chord": "G",
+              "position": 0
+            }
+          ]
+        },
+        {
+          "text": "Germinó la semilla del cielo azul,",
+          "chords": [
+            {
+              "chord": "Em",
+              "position": 0
+            }
+          ]
+        },
+        {
+          "text": "volveré a ese lugar donde nací.",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 0
+            },
+            {
+              "chord": "Am",
+              "position": 16
+            },
+            {
+              "chord": "D",
+              "position": 29
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chorus",
+      "lines": [
+        {
+          "text": "De sol, espiga y deseo,",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 0
+            },
+            {
+              "chord": "G",
+              "position": 21
+            }
+          ]
+        },
+        {
+          "text": "son sus manos en mi pelo,",
+          "chords": [
+            {
+              "chord": "Am",
+              "position": 0
+            },
+            {
+              "chord": "D",
+              "position": 21
+            }
+          ]
+        },
+        {
+          "text": "de nieve, huracán y abismos,",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 0
+            },
+            {
+              "chord": "G",
+              "position": 21
+            }
+          ]
+        },
+        {
+          "text": "el sitio de mis recreo.",
+          "chords": [
+            {
+              "chord": "Am",
+              "position": 0
+            },
+            {
+              "chord": "D",
+              "position": 21
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Verse",
+      "lines": [
+        {
+          "text": "Viento que en su murmullo parece hablar,",
+          "chords": [
+            {
+              "chord": "G",
+              "position": 0
+            }
+          ]
+        },
+        {
+          "text": "mueve el mundo con gracia los ves bailar,",
+          "chords": [
+            {
+              "chord": "Em",
+              "position": 0
+            }
+          ]
+        },
+        {
+          "text": "y con él el escenario de mi hogar.",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 0
+            },
+            {
+              "chord": "Am",
+              "position": 16
+            },
+            {
+              "chord": "D",
+              "position": 33
+            }
+          ]
+        },
+        {
+          "text": "Mar bandeja de plata, mar infernal,",
+          "chords": [
+            {
+              "chord": "G",
+              "position": 0
+            }
+          ]
+        },
+        {
+          "text": "es un temperamento muy natural,",
+          "chords": [
+            {
+              "chord": "Em",
+              "position": 0
+            }
+          ]
+        },
+        {
+          "text": "poco o nada cuesta ser uno más.",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 0
+            },
+            {
+              "chord": "Am",
+              "position": 14
+            },
+            {
+              "chord": "D",
+              "position": 29
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chorus",
+      "lines": [
+        {
+          "text": "De sol, espiga y deseo,",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 0
+            },
+            {
+              "chord": "G",
+              "position": 21
+            }
+          ]
+        },
+        {
+          "text": "son sus manos en mi pelo,",
+          "chords": [
+            {
+              "chord": "Am",
+              "position": 0
+            },
+            {
+              "chord": "D",
+              "position": 21
+            }
+          ]
+        },
+        {
+          "text": "de nieve, huracán y abismos,",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 0
+            },
+            {
+              "chord": "G",
+              "position": 21
+            }
+          ]
+        },
+        {
+          "text": "el sitio de mis recreo.",
+          "chords": [
+            {
+              "chord": "Am",
+              "position": 0
+            },
+            {
+              "chord": "D",
+              "position": 21
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chorus",
+      "lines": [
+        {
+          "text": "Silencio, brisa y cordura,",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 0
+            },
+            {
+              "chord": "G",
+              "position": 23
+            }
+          ]
+        },
+        {
+          "text": "dan aliento a mi locura,",
+          "chords": [
+            {
+              "chord": "Am",
+              "position": 0
+            },
+            {
+              "chord": "D",
+              "position": 22
+            }
+          ]
+        },
+        {
+          "text": "hay nieve, hay fuego, hay deseo,",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 0
+            },
+            {
+              "chord": "G",
+              "position": 26
+            }
+          ]
+        },
+        {
+          "text": "allí donde me recreo.",
+          "chords": [
+            {
+              "chord": "Am",
+              "position": 0
+            },
+            {
+              "chord": "D",
+              "position": 18
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": 1788693083230,
+  "title": "Girls Just Wanna Have Fun",
+  "artist": "Miley Cyrus",
+  "key": "No Capo (High) - 6th (Low)",
+  "sections": [
+    {
+  "title": "Riff",
+  "type": "tabs",
+    "tabs": [
+    "_______________________________________",
+    "Chord|D                                |",
+    "    e|2p3-2-x----0-2--|2p3-2-x----0-2-0|",
+    "    B|3---3-x----3-3--|3---3-x----3-3-2|",
+    "    G|2---2-x----2-2--|3---3-x----3-3-3|",
+    "    D|----------------|----------------|",
+    "    A|----------------|----------------|",
+    "    E|----------------|----------------|",
+    "_______________________________________",
+    "Chord|                                 |",
+    "    e|2p3-2-x----0-2--|2p3-2-x----0----|",
+    "    B|3---3-x----3-3--|3---3-x----3-3-5|",
+    "    G|2---2-x----2-2--|3---3-x----3-4-6|",
+    "    D|----------------|-------------5-7|",
+    "    A|----------------|----------------|",
+    "    E|----------------|----------------|",
+    "_______________________________________"
+    ]
+    },
+    {
+      "title": "Verse 1",
+      "lines": [
+        {
+          "text": "I come home in the mornin' light",
+          "chords": [
+            {
+              "chord": "D",
+              "position": 0
+            }
+          ]
+        },
+        {
+          "text": "My mother says when you gonna live your life right",
+          "chords": [
+            {
+              "chord": "Bm",
+              "position": 4
+            }
+          ]
+        },
+        {
+          "text": "oh mother dear we're not the fortunate ones",
+          "chords": [
+            {
+              "chord": "G",
+              "position": 0
+            }
+          ]
+        },
+        {
+          "text": "and girls they wanna have fun",
+          "chords": [
+            {
+              "chord": "Bm",
+              "position": 7
+            },
+            {
+              "chord": "A",
+              "position": 21
+            },
+            {
+              "chord": "G",
+              "position": 25
+            }
+          ]
+        },
+        {
+          "text": "oh girls just wanna have fun",
+          "chords": [
+            {
+              "chord": "Bm",
+              "position": 6
+            },
+            {
+              "chord": "A",
+              "position": 21
+            },
+            {
+              "chord": "D",
+              "position": 25
+            }
+          ]
+        }
+      ]
+    },
+    {
+  "title": "Riff",
+  "type": "tabs"
+    },
+    {
+      "title": "Verse 2",
+      "lines": [
+        {
+          "text": "The phone rings in the middle of the night",
+          "chords": [
+            {
+              "chord": "D",
+              "position": 0
+            }
+          ]
+        },
+        {
+          "text": "My father yells whatcha gonna do with your life",
+          "chords": [
+            {
+              "chord": "Bm",
+              "position": 6
+            }
+          ]
+        },
+        {
+          "text": "oh daddy dear you know you're still number one",
+          "chords": [
+            {
+              "chord": "G",
+              "position": 0
+            }
+          ]
+        },
+        {
+          "text": "but girls they wanna have fun",
+          "chords": [
+            {
+              "chord": "Bm",
+              "position": 7
+            },
+            {
+              "chord": "A",
+              "position": 21
+            },
+            {
+              "chord": "G",
+              "position": 26
+            }
+          ]
+        },
+        {
+          "text": "oh girls just wanna have",
+          "chords": [
+            {
+              "chord": "Bm",
+              "position": 6
+            },
+            {
+              "chord": "A",
+              "position": 22
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chorus",
+      "lines": [
+        {
+          "text": "That's all they really want",
+          "chords": [
+            {
+              "chord": "D",
+              "position": 0
+            }
+          ]
+        },
+        {
+          "text": "is some fun",
+          "chords": [
+            {
+              "chord": "Bm",
+              "position": 0
+            }
+          ]
+        },
+        {
+          "text": "when the workin' day is done",
+          "chords": [
+            {
+              "chord": "D",
+              "position": 0
+            }
+          ]
+        },
+        {
+          "text": "oh girls, they wanna have fun",
+          "chords": [
+            {
+              "chord": "Bm",
+              "position": 5
+            },
+            {
+              "chord": "A",
+              "position": 21
+            },
+            {
+              "chord": "G",
+              "position": 27
+            }
+          ]
+        },
+        {
+          "text": "oh girls just wanna have fun",
+          "chords": [
+            {
+              "chord": "Bm",
+              "position": 4
+            },
+            {
+              "chord": "A",
+              "position": 20
+            },
+            {
+              "chord": "D",
+              "position": 26
+            }
+          ]
+        },
+        {
+          "text": "girls they wanna, wanna have fun",
+          "chords": [
+            {
+              "chord": "D",
+              "position": 0
+            },
+            {
+              "chord": "A",
+              "position": 24
+            },
+            {
+              "chord": "Bm",
+              "position": 29
+            }
+          ]
+        },
+        {
+          "text": "girls wanna have",
+          "chords": [
+            {
+              "chord": "A",
+              "position": 6
+            },
+            {
+              "chord": "D",
+              "position": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Verse 3",
+      "lines": [
+        {
+          "text": "Some boys take a beautiful girl",
+          "chords": [
+            {
+              "chord": "D",
+              "position": 0
+            }
+          ]
+        },
+        {
+          "text": "and hide her away from the rest of the world",
+          "chords": [
+            {
+              "chord": "Bm",
+              "position": 8
+            }
+          ]
+        },
+        {
+          "text": "I wanna be the one to walk in the sun",
+          "chords": [
+            {
+              "chord": "G",
+              "position": 0
+            }
+          ]
+        },
+        {
+          "text": "oh girls they wanna have fun",
+          "chords": [
+            {
+              "chord": "Bm",
+              "position": 6
+            },
+            {
+              "chord": "G",
+              "position": 26
+            }
+          ]
+        },
+        {
+          "text": "oh girls just wanna have",
+          "chords": [
+            {
+              "chord": "Bm",
+              "position": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chorus",
+      "lines": [
+        {
+          "text": "That's all they really want",
+          "chords": [
+            {
+              "chord": "D",
+              "position": 0
+            }
+          ]
+        },
+        {
+          "text": "is some fun",
+          "chords": [
+            {
+              "chord": "Bm",
+              "position": 0
+            }
+          ]
+        },
+        {
+          "text": "when the workin' day is done",
+          "chords": [
+            {
+              "chord": "D",
+              "position": 0
+            }
+          ]
+        },
+        {
+          "text": "oh girls, they wanna have fun",
+          "chords": [
+            {
+              "chord": "Bm",
+              "position": 5
+            },
+            {
+              "chord": "A",
+              "position": 21
+            },
+            {
+              "chord": "G",
+              "position": 27
+            }
+          ]
+        },
+        {
+          "text": "oh girls just wanna have fun",
+          "chords": [
+            {
+              "chord": "Bm",
+              "position": 4
+            },
+            {
+              "chord": "A",
+              "position": 20
+            },
+            {
+              "chord": "D",
+              "position": 26
+            }
+          ]
+        },
+        {
+          "text": "girls they wanna, wanna have fun",
+          "chords": [
+            {
+              "chord": "D",
+              "position": 0
+            },
+            {
+              "chord": "A",
+              "position": 24
+            },
+            {
+              "chord": "Bm",
+              "position": 29
+            }
+          ]
+        },
+        {
+          "text": "girls wanna have",
+          "chords": [
+            {
+              "chord": "A",
+              "position": 6
+            },
+            {
+              "chord": "D",
+              "position": 13
+            }
+          ]
+        },
+        {
+          "text": "they just want they just want",
+          "chords": [
+            {
+              "chord": "D",
+              "position": 0
+            }
+          ]
+        },
+        {
+          "text": "they just want they just want",
+          "chords": [
+            {
+              "chord": "Bm",
+              "position": 0
+            }
+          ]
+        },
+        {
+          "text": "That's all they really want",
+          "chords": [
+            {
+              "chord": "D",
+              "position": 0
+            }
+          ]
+        },
+        {
+          "text": "is some fun",
+          "chords": [
+            {
+              "chord": "Bm",
+              "position": 0
+            }
+          ]
+        },
+        {
+          "text": "when the workin' day is done",
+          "chords": [
+            {
+              "chord": "D",
+              "position": 0
+            }
+          ]
+        },
+        {
+          "text": "oh girls, they wanna have fun",
+          "chords": [
+            {
+              "chord": "Bm",
+              "position": 5
+            },
+            {
+              "chord": "A",
+              "position": 21
+            },
+            {
+              "chord": "G",
+              "position": 26
+            }
+          ]
+        },
+        {
+          "text": "oh girls just wanna have fun",
+          "chords": [
+            {
+              "chord": "Bm",
+              "position": 4
+            },
+            {
+              "chord": "A",
+              "position": 20
+            },
+            {
+              "chord": "D",
+              "position": 26
+            }
+          ]
+        },
+        {
+          "text": "girls they wanna, wanna have fun",
+          "chords": [
+            {
+              "chord": "D",
+              "position": 0
+            },
+            {
+              "chord": "A",
+              "position": 25
+            },
+            {
+              "chord": "Bm",
+              "position": 29
+            }
+          ]
+        },
+        {
+          "text": "girls wanna have",
+          "chords": [
+            {
+              "chord": "A",
+              "position": 6
+            },
+            {
+              "chord": "D",
+              "position": 13
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": 1788694616713,
+  "title": "Daisies",
+  "artist": "Justin Bieber",
+  "key": "3rd",
+  "sections": [
+    {
+  "title": "Finguerpicking",
+  "type": "tabs",
+    "tabs": [
+    "[Intro]  ",
+    "____________________________________________",
+    "    e|-------------------------------------|",
+    "    B|-------------------------------------|",
+    "    G|----2h4-2-0--0--------------0--------|",
+    "    D|----0---0-0-4------2----0h4----------|",
+    "    A|--------------0-3-----5--------------|",
+    "    E|--3-------0-------3-3--5-------------|",
+    "",
+    "",
+    "    e|-------------------------------------|",
+    "    B|-----0-------------------------------|",
+    "    G|----2--------0-----------------0-----|",
+    "    D|---0--------4-------2----4---4-------|",
+    "    A|-----------2---0-3-------5---5-------|",
+    "    E|--3---2---0--------3-3--5---5--------|",
+    "____________________________________________",
+    "",
+    "[Verse]  ",
+    "____________________________________________",
+    "    e|-------------------------------------|",
+    "    B|-----0-------------------------------|",
+    "    G|----2--------0----------------0------|",
+    "    D|---0--------4-------2------0p4-------|",
+    "    A|-----------2---0-3-----5-------------|",
+    "    E|--3---2---0--------3-3---5-----------|",
+    "____________________________________________",
+    "",
+    "[Chorus]",
+    "____________________________________________",
+    "    e|------------------|------------------|",
+    "    B|------------------|------------------|",
+    "    G|------------------|------------------|",
+    "    D|2-2-2-2-2-4-4-----|2-2-2-2-2-4-4-----|",
+    "    A|3-3-3-3-3-5-5-----|3-3-3-3-3-5-5-----|",
+    "    E|3-3-3-3-3-5-5-----|3-3-3-3-3-5-5-----|",
+    "____________________________________________",
+    "",
+    "[Bridge]  ",
+    "____________________________________________",
+    "    e|------------------|------------------|",
+    "    B|------------------|------------------|",
+    "    G|------2-----------|------2-----------|",
+    "    D|--0---------0-----|--0---------0-----|",
+    "    A|------------------|------------------|",
+    "    E|3---3-------------|3---3-------------|",
+    "",
+    "",
+    "    e|------------------|------------------|",
+    "    B|------------------|------------------|",
+    "    G|------0-----------|------0-----------|",
+    "    D|--0---------0-----|--0---------0-----|",
+    "    A|2---2-------------|2---2-------------|",
+    "    E|------------------|------------------|",
+     "",
+    "",
+    "    e|------------------|------------------|",
+    "    B|------------------|------------------|",
+    "    G|------------0-----|------------0-----|",
+    "    D|--2----2h4--------|--2---2h4---0-----|     X2",
+    "    A|3---3-------------|3---3-------------|",
+    "    E|------------------|------------------|",
+    "____________________________________________"
+    ]
+    },
+    {
+      "title": "Verse 1",
+      "lines": [
+        {
+          "text": "Throwin' petals like, \"Do you love me or not?\"",
+          "chords": []
+        },
+        {
+          "text": "Head is spinnin', and it don't know when to stop",
+          "chords": []
+        },
+        {
+          "text": "'Cause you said, \"Forever,\" babe, did you mean it or not?",
+          "chords": []
+        },
+        {
+          "text": "Hold on, hold on",
+          "chords": []
+        },
+        {
+          "text": "You leave me on read, babe, but I still get the message",
+          "chords": []
+        },
+        {
+          "text": "Instead of a line, it's three dots, but I can connect them",
+          "chords": []
+        },
+        {
+          "text": "And if it ain't right, babe, you know I respect it",
+          "chords": []
+        },
+        {
+          "text": "But if you need time, just take your time",
+          "chords": []
+        },
+        {
+          "text": "Honey, I get it, I get it, I get it",
+          "chords": []
+        }
+      ]
+    },
+    {
+      "title": "Chorus",
+      "lines": [
+        {
+          "text": "Way you got me all in my head",
+          "chords": []
+        },
+        {
+          "text": "Think I'd rather you in my bed",
+          "chords": []
+        },
+        {
+          "text": "Whatever it is, you know I can take it",
+          "chords": []
+        },
+        {
+          "text": "I'm counting the days, how many days 'til I can see you again?",
+          "chords": []
+        }
+      ]
+    },
+    {
+      "title": "Verse 2",
+      "lines": [
+        {
+          "text": "Blowin' kisses like, \"Will you catch 'em or not?\"",
+          "chords": []
+        },
+        {
+          "text": "I'm Cupid with arrows, babe, I'm just shootin' my shot, mm-mm",
+          "chords": []
+        },
+        {
+          "text": "If I could get in, drop me a pin, hop in the- and come over",
+          "chords": []
+        },
+        {
+          "text": "Don't wanna be friends, just skin to skin, I wanna get closer and closer and closer, uh",
+          "chords": []
+        }
+      ]
+    },
+    {
+      "title": "Chorus",
+      "lines": [
+        {
+          "text": "The way you got me all in my head",
+          "chords": []
+        },
+        {
+          "text": "Think I'd rather you in my bed",
+          "chords": []
+        },
+        {
+          "text": "Whatever it is, you know I can take it",
+          "chords": []
+        },
+        {
+          "text": "I'm countin' the days, how many days 'til I can see you again?",
+          "chords": []
+        }
+      ]
+    },
+    {
+      "title": "Bridge",
+      "lines": [
+        {
+          "text": "You got me all, all, my love (All in my feelings, babe)",
+          "chords": []
+        },
+        {
+          "text": "And you got me all, I've been all in my feelings",
+          "chords": []
+        },
+        {
+          "text": "And you got me all, all weak in my knees every time (You got me all in my head, you got me all in my head,",
+          "chords": []
+        },
+        {
+          "text": "you got—)",
+          "chords": []
+        },
+        {
+          "text": "‘Cause you got me all, all in my feelings (You got me all in my head, you got me all in my head, you got—)",
+          "chords": []
+        },
+        {
+          "text": "Every time",
+          "chords": []
+        }
+      ]
+    },
+    {
+      "title": "Chorus",
+      "lines": [
+        {
+          "text": "The way you got me all in my head (The way you got me all in my head)",
+          "chords": []
+        },
+        {
+          "text": "Think I'd rather you in my bed",
+          "chords": []
+        },
+        {
+          "text": "Whatever it is, you know I can take it",
+          "chords": []
+        },
+        {
+          "text": "I'm countin' the days, how many days 'til I can see you again?",
+          "chords": []
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": 1788698538098,
+  "title": "What Was I Made For",
+  "artist": "Billie Eilish",
+  "key": "3rd",
+  "sections": [
+    {
+  "title": "Tabs",
+  "type": "tabs",
+    "tabs": [
+    "_______________________________________",
+    "Chord|C                                |",
+    "    e|----------------|----------------|",
+    "    B|0-1-------------|0-1-------------|",
+    "    G|--------0-------|--------0-------|     X2",
+    "    D|------2---------|------2----3----|",
+    "    A|----------------|----------------|",
+    "    E|----------------|----------------|",
+    "_______________________________________",
+    "Chord|                                 |",
+    "    e|----------------|----------------|",
+    "    B|----------------|----------------|     X2",
+    "    G|----------------|----0-----------|",
+    "    D|0-2-3---3-2-----|0-2------3-2----|",
+    "    A|----------------|----------------|",
+    "    E|----------------|----------------|",
+    "_______________________________________"
+    ]
+    },
+    {
+      "title": "Verse 1",
+      "lines": [
+        {
+          "text": "I used to float, now I just fall down",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 10
+            },
+            {
+              "chord": "Em",
+              "position": 17
+            },
+            {
+              "chord": "Fmaj7",
+              "position": 28
+            }
+          ]
+        },
+        {
+          "text": "I used to know but I'm not sure now",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 10
+            },
+            {
+              "chord": "Em",
+              "position": 15
+            },
+            {
+              "chord": "Fmaj7",
+              "position": 28
+            }
+          ]
+        },
+        {
+          "text": "What I was made for",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 11
+            },
+            {
+              "chord": "Em",
+              "position": 20
+            },
+            {
+              "chord": "Fmaj7",
+              "position": 23
+            }
+          ]
+        },
+        {
+          "text": "What was I made for?",
+          "chords": [
+            {
+              "chord": "Am",
+              "position": 11
+            },
+            {
+              "chord": "Em",
+              "position": 21
+            },
+            {
+              "chord": "Fmaj7",
+              "position": 24
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Verse 2",
+      "lines": [
+        {
+          "text": "Takin' a drive, I was an ideal",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 9
+            },
+            {
+              "chord": "Em",
+              "position": 16
+            },
+            {
+              "chord": "Fmaj7",
+              "position": 26
+            }
+          ]
+        },
+        {
+          "text": "Looked so alive, turns out I'm not real",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 11
+            },
+            {
+              "chord": "Em",
+              "position": 17
+            },
+            {
+              "chord": "Fmaj7",
+              "position": 31
+            }
+          ]
+        },
+        {
+          "text": "Just something you paid for",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 19
+            },
+            {
+              "chord": "Em",
+              "position": 28
+            },
+            {
+              "chord": "Fmaj7",
+              "position": 31
+            }
+          ]
+        },
+        {
+          "text": "What was I made for?",
+          "chords": [
+            {
+              "chord": "Am",
+              "position": 11
+            },
+            {
+              "chord": "Em",
+              "position": 21
+            },
+            {
+              "chord": "Fmaj7",
+              "position": 24
+            },
+            {
+              "chord": "Em",
+              "position": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chorus",
+      "lines": [
+        {
+          "text": "'Cause I, I",
+          "chords": [
+            {
+              "chord": "Dm",
+              "position": 2
+            },
+            {
+              "chord": "G7",
+              "position": 10
+            }
+          ]
+        },
+        {
+          "text": "I don't know how to feel",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 2
+            },
+            {
+              "chord": "Em",
+              "position": 13
+            },
+            {
+              "chord": "F",
+              "position": 20
+            }
+          ]
+        },
+        {
+          "text": "But I wanna try",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 6
+            },
+            {
+              "chord": "Em",
+              "position": 14
+            },
+            {
+              "chord": "F",
+              "position": 18
+            }
+          ]
+        },
+        {
+          "text": "I don't know how to feel",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 2
+            },
+            {
+              "chord": "Em",
+              "position": 12
+            },
+            {
+              "chord": "F",
+              "position": 20
+            }
+          ]
+        },
+        {
+          "text": "But someday I might",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 5
+            },
+            {
+              "chord": "Em",
+              "position": 11
+            },
+            {
+              "chord": "F",
+              "position": 15
+            }
+          ]
+        },
+        {
+          "text": "Someday I might",
+          "chords": [
+            {
+              "chord": "Am",
+              "position": 1
+            },
+            {
+              "chord": "Em",
+              "position": 8
+            },
+            {
+              "chord": "F",
+              "position": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Post-Chorus",
+      "lines": [
+        {
+          "text": "Mm, mm-mm, aah-ooh",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 0
+            },
+            {
+              "chord": "Em",
+              "position": 7
+            },
+            {
+              "chord": "Fmaj7",
+              "position": 12
+            }
+          ]
+        },
+        {
+          "text": "Mm-mm-mm, mm-mm, mm-mm",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 6
+            },
+            {
+              "chord": "Em",
+              "position": 13
+            },
+            {
+              "chord": "Fmaj7",
+              "position": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Verse 3",
+      "lines": [
+        {
+          "text": "When did it end? All the enjoyment",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 12
+            },
+            {
+              "chord": "Em",
+              "position": 17
+            },
+            {
+              "chord": "Fmaj7",
+              "position": 27
+            }
+          ]
+        },
+        {
+          "text": "I'm sad again, don't tell my boyfriend",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 9
+            },
+            {
+              "chord": "Em",
+              "position": 15
+            },
+            {
+              "chord": "Fmaj7",
+              "position": 29
+            }
+          ]
+        },
+        {
+          "text": "It's not what he's made for",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 19
+            },
+            {
+              "chord": "Em",
+              "position": 28
+            },
+            {
+              "chord": "Fmaj7",
+              "position": 31
+            }
+          ]
+        },
+        {
+          "text": "What was I made for?",
+          "chords": [
+            {
+              "chord": "Am",
+              "position": 11
+            },
+            {
+              "chord": "Em",
+              "position": 20
+            },
+            {
+              "chord": "Fmaj7",
+              "position": 23
+            },
+            {
+              "chord": "Em",
+              "position": 29
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chorus",
+      "lines": [
+        {
+          "text": "'Cause I, 'cause I",
+          "chords": [
+            {
+              "chord": "Dm",
+              "position": 2
+            },
+            {
+              "chord": "G7",
+              "position": 17
+            }
+          ]
+        },
+        {
+          "text": "I don't know how to feel",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 2
+            },
+            {
+              "chord": "Em",
+              "position": 12
+            },
+            {
+              "chord": "F",
+              "position": 20
+            }
+          ]
+        },
+        {
+          "text": "But I wanna try",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 6
+            },
+            {
+              "chord": "Em",
+              "position": 14
+            },
+            {
+              "chord": "F",
+              "position": 18
+            }
+          ]
+        },
+        {
+          "text": "I don't know how to feel",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 2
+            },
+            {
+              "chord": "Em",
+              "position": 12
+            },
+            {
+              "chord": "F",
+              "position": 20
+            }
+          ]
+        },
+        {
+          "text": "But someday I might",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 5
+            },
+            {
+              "chord": "Em",
+              "position": 11
+            },
+            {
+              "chord": "F",
+              "position": 15
+            }
+          ]
+        },
+        {
+          "text": "Someday I might",
+          "chords": [
+            {
+              "chord": "Am",
+              "position": 1
+            },
+            {
+              "chord": "Em",
+              "position": 8
+            },
+            {
+              "chord": "F",
+              "position": 12
+            },
+            {
+              "chord": "Em",
+              "position": 16
+            },
+            {
+              "chord": "F",
+              "position": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Outro",
+      "lines": [
+        {
+          "text": "Think I forgot how to be happy",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 11
+            },
+            {
+              "chord": "Em",
+              "position": 15
+            },
+            {
+              "chord": "Fmaj7",
+              "position": 26
+            }
+          ]
+        },
+        {
+          "text": "Something I'm not, but something I can be",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 14
+            },
+            {
+              "chord": "Em",
+              "position": 23
+            },
+            {
+              "chord": "Fmaj7",
+              "position": 35
+            }
+          ]
+        },
+        {
+          "text": "Something I wait for",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 12
+            },
+            {
+              "chord": "Em",
+              "position": 20
+            },
+            {
+              "chord": "Fmaj7",
+              "position": 23
+            }
+          ]
+        },
+        {
+          "text": "Something I'm made for",
+          "chords": [
+            {
+              "chord": "Am",
+              "position": 14
+            },
+            {
+              "chord": "Em",
+              "position": 22
+            },
+            {
+              "chord": "Fmaj7",
+              "position": 25
+            },
+            {
+              "chord": "Em",
+              "position": 31
+            }
+          ]
+        },
+        {
+          "text": "Something I'm made for",
+          "chords": [
+            {
+              "chord": "Dm",
+              "position": 0
+            },
+            {
+              "chord": "G7",
+              "position": 18
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
 
 
