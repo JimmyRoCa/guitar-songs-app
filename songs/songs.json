@@ -21862,6 +21862,1737 @@
       ]
     }
   ]
+},
+{
+  "id": 1798027091246,
+  "title": "Photograph",
+  "artist": "Ed Sheeran",
+  "key": "1st",
+  "sections": [
+    {
+  "title": "Intro Riff",
+  "type": "tabs",
+    "tabs": [
+    "_________________________________________",
+    "Chord|C                                  |",
+    "    e|-----------------|-----------------|",
+    "    B|--1p0-1----------|--1p0-1----------|",
+    "    G|-----------0-----|-----------0-----|",
+    "    D|-------------3-2-|-------------3-2-|",
+    "    A|3----------------|3----------------|",
+    "    E|-----------------|-----------------|",
+    "_________________________________________",
+    "Chord|C                                  |",
+    "    e|-----------------|-----------------|",
+    "    B|--1p0-1----------|--1p0-1----------|",
+    "    G|-----------0-----|-----------0-----|",
+    "    D|-------------3-2-|-------------3-2-|",
+    "    A|0----------------|0----------------|",
+    "    E|-----------------|-----------------|",
+     "_________________________________________",
+    "Chord|C                                  |",
+    "    e|-----------------|-----------------|",
+    "    B|--1p0-1----------|--1p0-1----------|",
+    "    G|-----------0-----|-----------0-----|",
+    "    D|-------------3-2-|-------------3-2-|",
+    "    A|-----------------|-----------------|",
+    "    E|3----------------|3----------------|",
+     "_________________________________________",
+    "Chord|C                                  |",
+    "    e|-----------------|-----------------|",
+    "    B|--1p0-1----------|----1------------|",
+    "    G|-----------0-----|---0-------------|",
+    "    D|-------------3-2-|--3--------------|",
+    "    A|-----------------|-----------------|",
+    "    E|1----------------|1----------------|"
+    ]
+    },
+    {
+      "title": "Verse 1",
+      "lines": [
+        {
+          "text": "Loving can hurt",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 11
+            }
+          ]
+        },
+        {
+          "text": "Loving can hurt sometimes",
+          "chords": [
+            {
+              "chord": "Am",
+              "position": 11
+            }
+          ]
+        },
+        {
+          "text": "But it's the only thing that I know",
+          "chords": [
+            {
+              "chord": "G",
+              "position": 13
+            },
+            {
+              "chord": "F",
+              "position": 37
+            }
+          ]
+        },
+        {
+          "text": "When it gets hard",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 13
+            }
+          ]
+        },
+        {
+          "text": "You know it can get hard sometimes",
+          "chords": [
+            {
+              "chord": "Am",
+              "position": 20
+            }
+          ]
+        },
+        {
+          "text": "It is the only thing that makes us feel alive",
+          "chords": [
+            {
+              "chord": "G",
+              "position": 10
+            },
+            {
+              "chord": "F",
+              "position": 44
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pre-Chorus",
+      "lines": [
+        {
+          "text": "We keep this love in a photograph",
+          "chords": [
+            {
+              "chord": "Am",
+              "position": 0
+            },
+            {
+              "chord": "F",
+              "position": 24
+            }
+          ]
+        },
+        {
+          "text": "We make these memories for ourselves",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 0
+            },
+            {
+              "chord": "G",
+              "position": 24
+            }
+          ]
+        },
+        {
+          "text": "Where our eyes are never closing",
+          "chords": [
+            {
+              "chord": "Am",
+              "position": 10
+            }
+          ]
+        },
+        {
+          "text": "Our hearts were never broken",
+          "chords": [
+            {
+              "chord": "F",
+              "position": 5
+            }
+          ]
+        },
+        {
+          "text": "And times forever frozen still",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 5
+            },
+            {
+              "chord": "G",
+              "position": 31
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chorus",
+      "lines": [
+        {
+          "text": "So you can keep me inside the pocket of your",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 11
+            }
+          ]
+        },
+        {
+          "text": "Ripped jeans holding me closer till our",
+          "chords": [
+            {
+              "chord": "G",
+              "position": 0
+            }
+          ]
+        },
+        {
+          "text": "Eyes meet, you won't ever be alone",
+          "chords": [
+            {
+              "chord": "Am",
+              "position": 0
+            },
+            {
+              "chord": "F",
+              "position": 31
+            }
+          ]
+        },
+        {
+          "text": "Wait for me to come home",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Verse 2",
+      "lines": [
+        {
+          "text": "Loving can heal",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 12
+            }
+          ]
+        },
+        {
+          "text": "Loving can mend your soul",
+          "chords": [
+            {
+              "chord": "Am",
+              "position": 11
+            }
+          ]
+        },
+        {
+          "text": "And it's the only thing that I know",
+          "chords": [
+            {
+              "chord": "G",
+              "position": 13
+            },
+            {
+              "chord": "F",
+              "position": 37
+            }
+          ]
+        },
+        {
+          "text": "I swear it will get easier",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 20
+            }
+          ]
+        },
+        {
+          "text": "remember that with every piece of ya",
+          "chords": [
+            {
+              "chord": "Am",
+              "position": 27
+            }
+          ]
+        },
+        {
+          "text": "It is the only thing we take with us when we die",
+          "chords": [
+            {
+              "chord": "G",
+              "position": 13
+            },
+            {
+              "chord": "F",
+              "position": 49
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pre-Chorus",
+      "lines": [
+        {
+          "text": "We keep this love in a photograph",
+          "chords": [
+            {
+              "chord": "Am",
+              "position": 0
+            },
+            {
+              "chord": "F",
+              "position": 24
+            }
+          ]
+        },
+        {
+          "text": "We make these memories for ourselves",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 0
+            },
+            {
+              "chord": "G",
+              "position": 24
+            }
+          ]
+        },
+        {
+          "text": "Where our eyes are never closing",
+          "chords": [
+            {
+              "chord": "Am",
+              "position": 10
+            }
+          ]
+        },
+        {
+          "text": "Our hearts were never broken",
+          "chords": [
+            {
+              "chord": "F",
+              "position": 5
+            }
+          ]
+        },
+        {
+          "text": "And times forever frozen still",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 5
+            },
+            {
+              "chord": "G",
+              "position": 28
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chorus",
+      "lines": [
+        {
+          "text": "So you can keep me inside the pocket of your",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 11
+            }
+          ]
+        },
+        {
+          "text": "Ripped jeans holding me closer till our",
+          "chords": [
+            {
+              "chord": "G",
+              "position": 0
+            }
+          ]
+        },
+        {
+          "text": "Eyes meet, you won't ever be alone",
+          "chords": [
+            {
+              "chord": "Am",
+              "position": 0
+            },
+            {
+              "chord": "F",
+              "position": 33
+            }
+          ]
+        },
+        {
+          "text": "And if you hurt me that's okay baby, only",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 11
+            }
+          ]
+        },
+        {
+          "text": "Words bleed inside these pages you just",
+          "chords": [
+            {
+              "chord": "G",
+              "position": 0
+            }
+          ]
+        },
+        {
+          "text": "Hold me, and I won't ever let you go",
+          "chords": [
+            {
+              "chord": "Am",
+              "position": 0
+            },
+            {
+              "chord": "F",
+              "position": 32
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bridge",
+      "lines": [
+        {
+          "text": "Wait for me to come home",
+          "chords": [
+            {
+              "chord": "Am",
+              "position": 21
+            }
+          ]
+        },
+        {
+          "text": "Wait for me to come home",
+          "chords": [
+            {
+              "chord": "F",
+              "position": 21
+            }
+          ]
+        },
+        {
+          "text": "Wait for me to come home",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 21
+            }
+          ]
+        },
+        {
+          "text": "Wait for me to come home",
+          "chords": [
+            {
+              "chord": "G",
+              "position": 21
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chorus",
+      "lines": [
+        {
+          "text": "Oh, you can fit, me inside the necklace you got when you were",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 12
+            }
+          ]
+        },
+        {
+          "text": "16 next to your heartbeat where I",
+          "chords": [
+            {
+              "chord": "G",
+              "position": 0
+            }
+          ]
+        },
+        {
+          "text": "Should be, keep it deep within your soul",
+          "chords": [
+            {
+              "chord": "Am",
+              "position": 0
+            },
+            {
+              "chord": "F",
+              "position": 38
+            }
+          ]
+        },
+        {
+          "text": "And if you hurt me that's okay baby only",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 11
+            }
+          ]
+        },
+        {
+          "text": "Words bleed inside these pages you just",
+          "chords": [
+            {
+              "chord": "G",
+              "position": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": 1798028297965,
+  "title": "Chasing Cars",
+  "artist": "Snow Patrol",
+  "key": "No capo",
+  "sections": [
+    {
+  "title": "Riff",
+  "type": "tabs",
+    "tabs": [
+    "_____________________________________",
+    "    e|---------------|---------------|",
+    "    B|---------------|---------------|",
+    "    G|--9---9---9---9|--9---9---9---9|",
+    "    D|7---7---7---7--|7---7---7---7--|",
+    "    A|---------------|---------------|",
+    "    E|---------------|---------------|",
+    "_____________________________________",
+    "    e|---------------|---------------|",
+    "    B|---------------|---------------|",
+    "    G|--9---9---9---9|--9---9---9---9|",
+    "    D|6---6---6---6--|6---6---6---6--|",
+    "    A|---------------|---------------|",
+    "    E|---------------|---------------|",
+    "_____________________________________",
+    "    e|---------------|---------------|",
+    "    B|---------------|---------------|",
+    "    G|--9---9---9---9|--9---9---9---9|",
+    "    D|0---0---0---0--|0---0---0---0--|",
+    "    A|---------------|---------------|",
+    "    E|---------------|---------------|",
+    "_____________________________________",
+    "    e|---------------|---------------|",
+    "    B|---------------|---------------|",
+    "    G|--9---9---9---9|--9---9---9---9|",
+    "    D|7---7---7---7--|7---7---7---7--|",
+    "    A|---------------|---------------|",
+    "    E|---------------|---------------|",
+    "_____________________________________"
+    ]
+    },
+    {
+      "title": "Verse 1",
+      "lines": [
+        {
+          "text": "We'll do it all, everything, on our own.",
+          "chords": [
+            {
+              "chord": "A",
+              "position": 0
+            },
+            {
+              "chord": "E",
+              "position": 17
+            },
+            {
+              "chord": "D",
+              "position": 28
+            },
+            {
+              "chord": "A",
+              "position": 41
+            }
+          ]
+        },
+        {
+          "text": "We don't need anything, or anyone.",
+          "chords": [
+            {
+              "chord": "A",
+              "position": 0
+            },
+            {
+              "chord": "E",
+              "position": 14
+            },
+            {
+              "chord": "D",
+              "position": 25
+            },
+            {
+              "chord": "A",
+              "position": 35
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chorus",
+      "lines": [
+        {
+          "text": "If I lay here, if I just lay here",
+          "chords": [
+            {
+              "chord": "A",
+              "position": 9
+            },
+            {
+              "chord": "E",
+              "position": 25
+            }
+          ]
+        },
+        {
+          "text": "Would you lie with me, and just forget the world.",
+          "chords": [
+            {
+              "chord": "D",
+              "position": 14
+            },
+            {
+              "chord": "A",
+              "position": 50
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Verse 2",
+      "lines": [
+        {
+          "text": "I don't quite know how to say how I feel",
+          "chords": [
+            {
+              "chord": "A",
+              "position": 0
+            },
+            {
+              "chord": "E",
+              "position": 18
+            },
+            {
+              "chord": "D",
+              "position": 31
+            },
+            {
+              "chord": "A",
+              "position": 42
+            }
+          ]
+        },
+        {
+          "text": "Those three words, are said too much, they're not enough.",
+          "chords": [
+            {
+              "chord": "A",
+              "position": 0
+            },
+            {
+              "chord": "E",
+              "position": 18
+            },
+            {
+              "chord": "D",
+              "position": 37
+            },
+            {
+              "chord": "A",
+              "position": 57
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chorus",
+      "lines": [
+        {
+          "text": "If I lay here, if I just lay here",
+          "chords": [
+            {
+              "chord": "A",
+              "position": 9
+            },
+            {
+              "chord": "E",
+              "position": 25
+            }
+          ]
+        },
+        {
+          "text": "Would you lie with me, and just forget the world.",
+          "chords": [
+            {
+              "chord": "D",
+              "position": 14
+            },
+            {
+              "chord": "A",
+              "position": 50
+            }
+          ]
+        },
+        {
+          "text": "Forget what we're told, before we get too old",
+          "chords": [
+            {
+              "chord": "A",
+              "position": 18
+            },
+            {
+              "chord": "E",
+              "position": 38
+            }
+          ]
+        },
+        {
+          "text": "Show me a garden that's bursting into life.",
+          "chords": [
+            {
+              "chord": "D",
+              "position": 10
+            },
+            {
+              "chord": "A",
+              "position": 44
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Verse 3",
+      "lines": [
+        {
+          "text": "Let's waste time, chasing cars, around our heads.",
+          "chords": [
+            {
+              "chord": "A",
+              "position": 0
+            },
+            {
+              "chord": "E",
+              "position": 19
+            },
+            {
+              "chord": "D",
+              "position": 33
+            },
+            {
+              "chord": "A",
+              "position": 50
+            }
+          ]
+        },
+        {
+          "text": "I need your grace to remind me, to find my own.",
+          "chords": [
+            {
+              "chord": "A",
+              "position": 0
+            },
+            {
+              "chord": "E",
+              "position": 18
+            },
+            {
+              "chord": "D",
+              "position": 32
+            },
+            {
+              "chord": "A",
+              "position": 51
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chorus",
+      "lines": [
+        {
+          "text": "If I lay here, if I just lay here",
+          "chords": [
+            {
+              "chord": "A",
+              "position": 9
+            },
+            {
+              "chord": "E",
+              "position": 25
+            }
+          ]
+        },
+        {
+          "text": "Would you lie with me, and just forget the world.",
+          "chords": [
+            {
+              "chord": "D",
+              "position": 14
+            },
+            {
+              "chord": "A",
+              "position": 50
+            }
+          ]
+        },
+        {
+          "text": "Forget what we're told, before we get too old",
+          "chords": [
+            {
+              "chord": "A",
+              "position": 18
+            },
+            {
+              "chord": "E",
+              "position": 38
+            }
+          ]
+        },
+        {
+          "text": "Show me a garden that's bursting into life.",
+          "chords": [
+            {
+              "chord": "D",
+              "position": 10
+            },
+            {
+              "chord": "A",
+              "position": 44
+            }
+          ]
+        },
+        {
+          "text": "All that I am, all that I ever was",
+          "chords": [
+            {
+              "chord": "A",
+              "position": 11
+            },
+            {
+              "chord": "E",
+              "position": 26
+            }
+          ]
+        },
+        {
+          "text": "Is here in your perfect eyes, they're all I can see",
+          "chords": [
+            {
+              "chord": "D",
+              "position": 16
+            },
+            {
+              "chord": "A",
+              "position": 52
+            }
+          ]
+        },
+        {
+          "text": "I don't know where, confused about how as well",
+          "chords": [
+            {
+              "chord": "A",
+              "position": 13
+            },
+            {
+              "chord": "E",
+              "position": 35
+            }
+          ]
+        },
+        {
+          "text": "just know that these things will never change for us at all.",
+          "chords": [
+            {
+              "chord": "D",
+              "position": 21
+            },
+            {
+              "chord": "A",
+              "position": 61
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Outro",
+      "lines": [
+        {
+          "text": "If I lay here, if I just lay here",
+          "chords": [
+            {
+              "chord": "A",
+              "position": 9
+            },
+            {
+              "chord": "E",
+              "position": 25
+            }
+          ]
+        },
+        {
+          "text": "Would you lie with me, and just forget the world.",
+          "chords": [
+            {
+              "chord": "D",
+              "position": 14
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": 1798029349563,
+  "title": "I Want It That Way",
+  "artist": "Backstreet Boys",
+  "key": "2nd",
+  "sections": [
+    {
+  "title": "Riff",
+  "type": "tabs",
+    "tabs": [
+    "______________________________",
+    "Chord|Em                     |",
+    "    e|-----------------------|",
+    "    B|------0--------0⏜1p0---|",
+    "    G|---------0------------0|",
+    "    D|---2--------2----------|",
+    "    A|-----------------------|",
+    "    E|0----------------------|",
+    "______________________________",
+    "Chord|C        G             |",
+    "    e|-----------------------|",
+    "    B|------0-----------3----|",
+    "    G|---------------0-----0-|",
+    "    D|---2--------0----------|",
+    "    A|3----------------------|",
+    "    E|---------3-------------|",
+    "______________________________"
+    ]
+    },
+    {
+      "title": "Verse",
+      "lines": [
+        {
+          "text": "You are    my fire",
+          "chords": [
+            {
+              "chord": "Em",
+              "position": 8
+            },
+            {
+              "chord": "C",
+              "position": 15
+            },
+            {
+              "chord": "G",
+              "position": 18
+            }
+          ]
+        },
+        {
+          "text": "The one    desire",
+          "chords": [
+            {
+              "chord": "Em",
+              "position": 7
+            },
+            {
+              "chord": "C",
+              "position": 15
+            },
+            {
+              "chord": "G",
+              "position": 17
+            }
+          ]
+        },
+        {
+          "text": "Believe   when I say",
+          "chords": [
+            {
+              "chord": "Em",
+              "position": 7
+            },
+            {
+              "chord": "C",
+              "position": 15
+            },
+            {
+              "chord": "G",
+              "position": 18
+            }
+          ]
+        },
+        {
+          "text": "I want it that way",
+          "chords": [
+            {
+              "chord": "Em",
+              "position": 0
+            },
+            {
+              "chord": "D",
+              "position": 12
+            },
+            {
+              "chord": "G",
+              "position": 16
+            }
+          ]
+        },
+        {
+          "text": "But we   are two worlds apart",
+          "chords": [
+            {
+              "chord": "Em",
+              "position": 6
+            },
+            {
+              "chord": "C",
+              "position": 14
+            },
+            {
+              "chord": "G",
+              "position": 18
+            },
+            {
+              "chord": "Em",
+              "position": 25
+            }
+          ]
+        },
+        {
+          "text": "Can't reach to your heart",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 7
+            },
+            {
+              "chord": "G",
+              "position": 12
+            },
+            {
+              "chord": "Em",
+              "position": 21
+            }
+          ]
+        },
+        {
+          "text": "When you say",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 6
+            },
+            {
+              "chord": "G",
+              "position": 10
+            }
+          ]
+        },
+        {
+          "text": "That I want it that way",
+          "chords": [
+            {
+              "chord": "Em",
+              "position": 5
+            },
+            {
+              "chord": "D",
+              "position": 16
+            },
+            {
+              "chord": "G",
+              "position": 21
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chorus",
+      "lines": [
+        {
+          "text": "Tell me why",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 9
+            }
+          ]
+        },
+        {
+          "text": "(Ain't nothin' but a heartache)",
+          "chords": [
+            {
+              "chord": "D",
+              "position": 21
+            },
+            {
+              "chord": "Em",
+              "position": 27
+            }
+          ]
+        },
+        {
+          "text": "Tell me why",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 9
+            }
+          ]
+        },
+        {
+          "text": "(Ain't nothin' but a mistake)",
+          "chords": [
+            {
+              "chord": "D",
+              "position": 20
+            },
+            {
+              "chord": "Em",
+              "position": 25
+            }
+          ]
+        },
+        {
+          "text": "(Tell me why)",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 10
+            }
+          ]
+        },
+        {
+          "text": "I never wanna hear you say",
+          "chords": [
+            {
+              "chord": "D",
+              "position": 15
+            },
+            {
+              "chord": "G",
+              "position": 24
+            }
+          ]
+        },
+        {
+          "text": "(I want it that way)",
+          "chords": [
+            {
+              "chord": "Em",
+              "position": 1
+            },
+            {
+              "chord": "D",
+              "position": 12
+            },
+            {
+              "chord": "G",
+              "position": 17
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Verse",
+      "lines": [
+        {
+          "text": "Am I   your fire",
+          "chords": [
+            {
+              "chord": "Em",
+              "position": 5
+            },
+            {
+              "chord": "C",
+              "position": 12
+            },
+            {
+              "chord": "G",
+              "position": 14
+            }
+          ]
+        },
+        {
+          "text": "Your one    desire",
+          "chords": [
+            {
+              "chord": "Em",
+              "position": 8
+            },
+            {
+              "chord": "C",
+              "position": 15
+            },
+            {
+              "chord": "G",
+              "position": 17
+            }
+          ]
+        },
+        {
+          "text": "Yes I know, it's too late",
+          "chords": [
+            {
+              "chord": "Em",
+              "position": 6
+            },
+            {
+              "chord": "C",
+              "position": 17
+            },
+            {
+              "chord": "G",
+              "position": 22
+            }
+          ]
+        },
+        {
+          "text": "But I want it that way",
+          "chords": [
+            {
+              "chord": "Em",
+              "position": 4
+            },
+            {
+              "chord": "D",
+              "position": 15
+            },
+            {
+              "chord": "G",
+              "position": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chorus",
+      "lines": [
+        {
+          "text": "Tell me why",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 9
+            }
+          ]
+        },
+        {
+          "text": "(Ain't nothin' but a heartache)",
+          "chords": [
+            {
+              "chord": "D",
+              "position": 21
+            },
+            {
+              "chord": "Em",
+              "position": 27
+            }
+          ]
+        },
+        {
+          "text": "Tell me why",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 9
+            }
+          ]
+        },
+        {
+          "text": "(Ain't nothin' but a mistake)",
+          "chords": [
+            {
+              "chord": "D",
+              "position": 21
+            },
+            {
+              "chord": "Em",
+              "position": 26
+            }
+          ]
+        },
+        {
+          "text": "(Tell me why)",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 10
+            }
+          ]
+        },
+        {
+          "text": "I never wanna hear you say",
+          "chords": [
+            {
+              "chord": "D",
+              "position": 15
+            },
+            {
+              "chord": "G",
+              "position": 24
+            }
+          ]
+        },
+        {
+          "text": "(I want it that way)",
+          "chords": [
+            {
+              "chord": "Em",
+              "position": 1
+            },
+            {
+              "chord": "B",
+              "position": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bridge",
+      "lines": [
+        {
+          "text": "Now I can see that we're falling apart",
+          "chords": [
+            {
+              "chord": "Em",
+              "position": 0
+            },
+            {
+              "chord": "G/D",
+              "position": 27
+            }
+          ]
+        },
+        {
+          "text": "From the way that it used to be, yeah",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 10
+            },
+            {
+              "chord": "Am",
+              "position": 29
+            },
+            {
+              "chord": "D",
+              "position": 35
+            }
+          ]
+        },
+        {
+          "text": "No matter the distance I want you to know",
+          "chords": [
+            {
+              "chord": "Em",
+              "position": 5
+            },
+            {
+              "chord": "G/D",
+              "position": 26
+            }
+          ]
+        },
+        {
+          "text": "That deep down inside of me...",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 6
+            },
+            {
+              "chord": "D",
+              "position": 25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Verse",
+      "lines": [
+        {
+          "text": "You are    my fire",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 7
+            },
+            {
+              "chord": "D",
+              "position": 14
+            },
+            {
+              "chord": "Em",
+              "position": 16
+            }
+          ]
+        },
+        {
+          "text": "The one    desire",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 7
+            },
+            {
+              "chord": "D",
+              "position": 14
+            },
+            {
+              "chord": "Em",
+              "position": 16
+            }
+          ]
+        },
+        {
+          "text": "You are",
+          "chords": [
+            {
+              "chord": "C",
+              "position": 5
+            }
+          ]
+        },
+        {
+          "text": "You are, you are, you are  (I want it...)",
+          "chords": [
+            {
+              "chord": "D",
+              "position": 13
+            },
+            {
+              "chord": "G",
+              "position": 22
+            },
+            {
+              "chord": "Em",
+              "position": 28
+            },
+            {
+              "chord": "D",
+              "position": 37
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chorus",
+      "lines": [
+        {
+          "text": "Don't wanna hear you (say)",
+          "chords": [
+            {
+              "chord": "D",
+              "position": 0
+            }
+          ]
+        },
+        {
+          "text": "Ain't nothin' but a heartache",
+          "chords": [
+            {
+              "chord": "D",
+              "position": 0
+            },
+            {
+              "chord": "E",
+              "position": 21
+            },
+            {
+              "chord": "F#m",
+              "position": 25
+            }
+          ]
+        },
+        {
+          "text": "Ain't nothin' but a mistake",
+          "chords": [
+            {
+              "chord": "D",
+              "position": 0
+            },
+            {
+              "chord": "E",
+              "position": 21
+            },
+            {
+              "chord": "F#m",
+              "position": 24
+            }
+          ]
+        },
+        {
+          "text": "I never wanna hear you say",
+          "chords": [
+            {
+              "chord": "D",
+              "position": 0
+            },
+            {
+              "chord": "E",
+              "position": 15
+            },
+            {
+              "chord": "A",
+              "position": 24
+            }
+          ]
+        },
+        {
+          "text": "I want it that way",
+          "chords": [
+            {
+              "chord": "F#m",
+              "position": 0
+            },
+            {
+              "chord": "E",
+              "position": 14
+            },
+            {
+              "chord": "A",
+              "position": 19
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chorus",
+      "lines": [
+        {
+          "text": "Tell me why",
+          "chords": [
+            {
+              "chord": "D",
+              "position": 9
+            }
+          ]
+        },
+        {
+          "text": "Ain't nothin' but a heartache",
+          "chords": [
+            {
+              "chord": "E",
+              "position": 20
+            },
+            {
+              "chord": "F#m",
+              "position": 25
+            }
+          ]
+        },
+        {
+          "text": "Tell me why",
+          "chords": [
+            {
+              "chord": "D",
+              "position": 9
+            }
+          ]
+        },
+        {
+          "text": "Ain't nothin' but a mistake",
+          "chords": [
+            {
+              "chord": "E",
+              "position": 20
+            },
+            {
+              "chord": "F#m",
+              "position": 23
+            }
+          ]
+        },
+        {
+          "text": "Tell me why",
+          "chords": [
+            {
+              "chord": "D",
+              "position": 9
+            }
+          ]
+        },
+        {
+          "text": "I never wanna hear you say",
+          "chords": [
+            {
+              "chord": "E",
+              "position": 15
+            },
+            {
+              "chord": "A",
+              "position": 24
+            }
+          ]
+        },
+        {
+          "text": "I want it that way",
+          "chords": [
+            {
+              "chord": "F#m",
+              "position": 0
+            },
+            {
+              "chord": "E",
+              "position": 11
+            },
+            {
+              "chord": "A",
+              "position": 16
+            }
+          ]
+        },
+        {
+          "text": "Tell me why",
+          "chords": [
+            {
+              "chord": "D",
+              "position": 9
+            }
+          ]
+        },
+        {
+          "text": "Ain't nothin' but a heartache",
+          "chords": [
+            {
+              "chord": "E",
+              "position": 20
+            },
+            {
+              "chord": "F#m",
+              "position": 25
+            }
+          ]
+        },
+        {
+          "text": "Ain't nothin' but a mistake",
+          "chords": [
+            {
+              "chord": "D",
+              "position": 0
+            },
+            {
+              "chord": "E",
+              "position": 22
+            },
+            {
+              "chord": "F#m",
+              "position": 25
+            }
+          ]
+        },
+        {
+          "text": "Tell me why",
+          "chords": [
+            {
+              "chord": "D",
+              "position": 9
+            }
+          ]
+        },
+        {
+          "text": "I never wanna hear you say",
+          "chords": [
+            {
+              "chord": "E",
+              "position": 15
+            },
+            {
+              "chord": "A",
+              "position": 24
+            }
+          ]
+        },
+        {
+          "text": "I want it that way",
+          "chords": [
+            {
+              "chord": "F#m",
+              "position": 0
+            },
+            {
+              "chord": "E",
+              "position": 11
+            },
+            {
+              "chord": "A",
+              "position": 16
+            }
+          ]
+        },
+        {
+          "text": "Cause, I want it that way",
+          "chords": [
+            {
+              "chord": "F#m",
+              "position": 6
+            },
+            {
+              "chord": "E",
+              "position": 18
+            },
+            {
+              "chord": "A",
+              "position": 23
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
 
 
